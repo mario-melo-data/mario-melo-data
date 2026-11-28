@@ -4,7 +4,7 @@ MSc Data Science with Distinction (72.03%) from City St George's, University of 
 
 ## Looking for
 
-Entry-level and graduate roles in credit risk analytics and modelling, model risk and validation, decisioning and strategy, and data science in financial services and fintech. Based in London with the right to work in the UK and EU.
+Entry-level and graduate roles in credit risk analytics and modelling, model risk and validation, decisioning and strategy, and data science in financial services and fintech. Based in London and open to relocating within the UK or the EU, with the right to work in the UK and EU.
 
 ## MSc dissertation with Registry Trust: Predictive Modelling of Area-Level Credit Risk in England (71%, Distinction)
 
