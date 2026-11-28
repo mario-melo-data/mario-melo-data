@@ -1,6 +1,6 @@
 # Mario Melo
 
-Recently completed MSc in Data Science at City St George's, University of London (taught-module average 72.6%, Distinction level; dissertation submitted, result pending), following a First-Class BSc (Hons) in Finance and Accounting (83.5%, Anglia Ruskin University).
+MSc Data Science with Distinction (72.03%) from City St George's, University of London, following a First-Class BSc (Hons) in Finance and Accounting (83.5%, Anglia Ruskin University).
 
 ## Looking for
 
