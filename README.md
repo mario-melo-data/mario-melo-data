@@ -15,7 +15,7 @@ Entry-level and graduate roles in credit risk analytics and modelling, model ris
 * Explained the model with SHAP, K-means explanation profiles and DiCE counterfactual scenarios; the prior-year rate, income and crime deprivation were the main drivers. A disparity audit found the model flagged 72.7% of areas in the most deprived decile and none in the least deprived.
 * Tested sensitivity to suppressed counts and to 5% and 20% targets, checked residual spatial dependence with Moran's I, and produced 2026 forecasts for all 33,755 areas.
 
-The code is not yet published on GitHub, and the Registry Trust data are not publicly available.
+Code and results: [area-level-credit-risk-england](https://github.com/mario-melo-data/area-level-credit-risk-england). The Registry Trust data are not publicly available.
 
 ## Projects
 
