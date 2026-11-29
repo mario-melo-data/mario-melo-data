@@ -6,7 +6,7 @@ MSc Data Science with Distinction (72.03%) from City St George's, University of 
 
 Entry-level and graduate roles in credit risk analytics and modelling, model risk and validation, decisioning and strategy, and data science in financial services and fintech. Based in London and open to relocating within the UK or the EU, with the right to work in the UK and EU.
 
-## MSc dissertation with Registry Trust: Predictive Modelling of Area-Level Credit Risk in England (71%, Distinction)
+## MSc dissertation in collaboration with Registry Trust: Predictive Modelling of Area-Level Credit Risk in England (71%, 60 credits)
 
 * Consumer County Court Judgments (CCJs) mark problem debt that has escalated to court, yet no published study was found predicting neighbourhood-level CCJ concentration in England. Designed a machine learning framework to predict which of England's 33,755 neighbourhoods (LSOAs) will fall into the top 10% for CCJ rates a year ahead.
 * Linked Registry Trust counts covering 4.4 million consumer judgments (2020 to 2025) with ONS adult population and Indices of Deprivation 2025 data, reconciling the extract to supplier totals and quantifying a 316,048-judgment (6.7%) suppression gap.
