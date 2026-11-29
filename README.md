@@ -14,6 +14,7 @@ Entry-level and graduate roles in credit risk analytics and modelling, model ris
 * The selected Logistic Regression reached mean PR-AUC 0.731 (7.3 times the 0.100 baseline), ROC-AUC 0.959 (Gini 0.92) and KS 0.79, and beat the persistence benchmark in all 4 test years. Platt calibration cut the baseline Logistic Regression's Brier score by 45% to 58% in every fold, and bootstrap 95% intervals quantify the uncertainty.
 * Explained the model with SHAP, K-means explanation profiles and DiCE counterfactual scenarios; the prior-year rate, income and crime deprivation were the main drivers. A disparity audit found the model flagged 72.7% of areas in the most deprived decile and none in the least deprived.
 * Tested sensitivity to suppressed counts and to 5% and 20% targets, checked residual spatial dependence with Moran's I, and produced 2026 forecasts for all 33,755 areas.
+* Published the full pipeline (12 notebooks, 8 modules) and the dissertation report; a fresh-clone rerun reproduced every table and figure exactly.
 
 Code and results: [area-level-credit-risk-england](https://github.com/mario-melo-data/area-level-credit-risk-england). The Registry Trust data are not publicly available.
 
